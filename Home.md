@@ -18,7 +18,10 @@ $ chmod 600 ~/.ssh/authorized_keys
 $ vi /etc/ssh/sshd_config
 
 -以下項目変更-
+  PubkeyAuthentication yes  # pub key 設定
+  AuthorizedKeysFile   .ssh/authorized_keys  # pub key full path
 　PasswordAuthentication no　# password認証off
+  ChallengeResponseAuthentication no # password認証off
 
 $ /etc/init.d/ssh restart
 ```
